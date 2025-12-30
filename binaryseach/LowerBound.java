@@ -1,3 +1,4 @@
+package binaryseach;
 public class LowerBound {
 
     public static int findLower(int[] arr,int target)

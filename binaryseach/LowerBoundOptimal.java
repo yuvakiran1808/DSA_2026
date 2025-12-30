@@ -1,3 +1,4 @@
+package binaryseach;
 
 
 public class LowerBoundOptimal {
